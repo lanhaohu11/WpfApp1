@@ -19,6 +19,10 @@ namespace WpfApp1
         public MainWindow()
         {
             InitializeComponent();
+
+            //初始化界面 MainViewModel
+            this.DataContext = new MainViewModel();
+
         }
     }
 }

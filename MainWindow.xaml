@@ -7,8 +7,13 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <!-- 核心：使用VirtualizingStackPanel（虚拟化容器），仅渲染可视区域的设备 -->
+
+
+    <Window.DataContext>
+        <local:MainViewModel/>
+    </Window.DataContext>
     <!--添加图片-->
     <Grid>
-        <Image Source="E:\MyProject\CSharpLanguage\WPF\start14\WpfApp1\image\Snipaste_2026-03-10_17-01-29.png" Stretch="UniformToFill"/>
+        <Button Content="保存文件" Height ="20" HorizontalAlignment="Center"   Command="{Binding SaveCommand}" />
     </Grid>
 </Window>
